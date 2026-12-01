@@ -150,7 +150,7 @@ export default function ContactPage() {
                                 <Mail className="h-6 w-6" />
                             </div>
                             <h3 className="font-semibold">Email</h3>
-                            <p className="text-sm text-muted-foreground">support@qrmonitor.com</p>
+                            <p className="text-sm text-muted-foreground">contact@qrmonitor.app</p>
                         </div>
                         <div className="flex flex-col items-center space-y-2">
                             <div className="p-3 rounded-full bg-primary/10 text-primary">

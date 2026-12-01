@@ -52,7 +52,7 @@ export default function PrivacyPage() {
                     <section>
                         <h2 className="text-2xl font-semibold mb-4">5. Contact Us</h2>
                         <p className="text-muted-foreground">
-                            If you have any questions about this privacy policy or our privacy practices, please contact us at: privacy@qrmonitor.com
+                            If you have any questions about this privacy policy or our privacy practices, please contact us at: contact@qrmonitor.app
                         </p>
                     </section>
                 </div>
